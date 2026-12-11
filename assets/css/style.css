@@ -626,6 +626,61 @@ body.is-opened .hero__content{opacity:1;transform:none}
 
 /* ---------- отсчёт ---------- */
 
+/* обложка-шапка с горизонтальным фото */
+.hero--header{
+  display:block;
+  min-height:0;
+  height:auto;
+  overflow:visible;
+  padding:0;
+  background:var(--paper);
+  color:var(--ink);
+}
+.hero--header .hero__media{
+  position:relative;
+  inset:auto;
+  width:100%;
+  aspect-ratio:4/3;
+  overflow:hidden;
+}
+.hero--header .hero__media img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 38%;
+  transform:none;
+  animation:none;
+}
+.hero--header .hero__veil,
+.hero--header .hero__frame{display:none}
+.hero--header .hero__content{
+  position:relative;
+  padding:28px var(--pad) 24px;
+  color:var(--ink);
+}
+body.is-opened .hero--header .hero__content{opacity:1;transform:none}
+.hero--header .hero__eyebrow{color:var(--muted)}
+.hero--header .names{color:var(--ink);text-shadow:none}
+.hero--header .names__amp{color:var(--gold)}
+.hero--header .hero__rule{background:rgba(41,37,32,.2)}
+.hero--header .hero__rule i{background:var(--gold)}
+.hero--header .hero__date{color:var(--ink-2)}
+.hero--header .hero__place{color:var(--muted)}
+.hero--header .hero__scroll{
+  position:relative;
+  left:auto;
+  bottom:auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:max-content;
+  margin:14px auto 0;
+  transform:none;
+  color:var(--muted);
+}
+.hero--header .hero__scroll-line{background:rgba(41,37,32,.25)}
+.hero--header .hero__scroll-text{color:var(--muted)}
+
 .countdown{
   padding:62px var(--pad) 66px;
   text-align:center;
@@ -1005,6 +1060,7 @@ body.is-opened .hero__content{opacity:1;transform:none}
 .shot:hover img{transform:scale(1.035)}
 .shot--portrait{aspect-ratio:4/5}
 .shot--land{width:88%;margin-left:auto;aspect-ratio:4/3}
+.shots--end{margin:28px 0 0}
 
 .polaroids{
   display:flex;
