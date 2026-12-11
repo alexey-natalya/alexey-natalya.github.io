@@ -195,7 +195,7 @@
 
   /* ---------- обратный отсчёт ---------- */
 
-  var target = new Date(cfg.date || '2026-12-26T13:00:00+03:00');
+  var target = new Date(cfg.date || '2026-12-26T12:45:00+03:00');
   if (isNaN(target.getTime())) target = new Date('2026-12-26T10:00:00Z');
 
   var units = {
